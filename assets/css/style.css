@@ -1,0 +1,359 @@
+/* ==========================
+   Global Styles
+========================== */
+
+:root {
+    --primary: #176b57;
+    --primary-dark: #104b3e;
+    --accent: #35b58b;
+    --background: #f7faf9;
+    --surface: #ffffff;
+    --text: #24332f;
+    --muted: #687873;
+    --border: #e2ebe7;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+a:focus-visible {
+    outline: 3px solid var(--accent);
+    outline-offset: 4px;
+    border-radius: 3px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+
+/* ==========================
+   Header
+========================== */
+
+.site-header {
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+}
+
+.header-content {
+    min-height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    color: var(--primary-dark);
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--accent);
+}
+
+.main-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+.main-nav a {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--muted);
+    transition: color 0.2s ease;
+}
+
+.main-nav a:hover {
+    color: var(--primary);
+}
+
+
+/* ==========================
+   Hero
+========================== */
+
+.hero {
+    background: linear-gradient(
+        135deg,
+        var(--primary-dark),
+        var(--primary)
+    );
+
+    color: white;
+    padding: 100px 0;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: #a9e8d1;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(36px, 5vw, 58px);
+    line-height: 1.15;
+    max-width: 700px;
+    margin-bottom: 24px;
+}
+
+.hero p {
+    font-size: 17px;
+    max-width: 650px;
+    color: #e0f1eb;
+}
+
+
+/* ==========================
+   Legal Resources
+========================== */
+
+.legal-section {
+    padding: 85px 0;
+}
+
+.legal-section h2,
+.contact-section h2 {
+    font-size: 32px;
+    color: var(--primary-dark);
+    margin-bottom: 12px;
+}
+
+.section-description {
+    color: var(--muted);
+    max-width: 650px;
+    margin-bottom: 40px;
+}
+
+.legal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.legal-card {
+    background: var(--surface);
+    padding: 32px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    transition: transform 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.legal-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(16, 75, 62, 0.08);
+}
+
+.card-number {
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.legal-card h3 {
+    color: var(--primary-dark);
+    font-size: 21px;
+    margin-bottom: 14px;
+}
+
+.legal-card p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.card-link {
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.card-link:hover {
+    color: var(--primary-dark);
+}
+
+
+/* ==========================
+   Contact Section
+========================== */
+
+.contact-section {
+    background: #edf5f1;
+    padding: 65px 0;
+}
+
+.contact-section p {
+    max-width: 650px;
+    color: var(--muted);
+}
+
+.contact-section a {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.contact-section a:hover {
+    color: var(--primary-dark);
+    text-decoration: underline;
+}
+
+
+/* ==========================
+   Legal Documents
+========================== */
+
+.legal-document {
+    background: var(--surface);
+    padding: 45px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.legal-document .last-updated {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 35px;
+}
+
+.legal-document h2 {
+    font-size: 23px;
+    color: var(--primary-dark);
+    margin-top: 35px;
+    margin-bottom: 15px;
+}
+
+.legal-document h3 {
+    font-size: 18px;
+    color: var(--primary);
+    margin-top: 25px;
+    margin-bottom: 10px;
+}
+
+.legal-document p {
+    color: var(--muted);
+    margin-bottom: 16px;
+}
+
+.legal-document ul {
+    color: var(--muted);
+    margin: 0 0 20px 25px;
+}
+
+.legal-document li {
+    margin-bottom: 8px;
+}
+
+.legal-document a {
+    color: var(--primary);
+    font-weight: 600;
+}
+
+.legal-document a:hover {
+    text-decoration: underline;
+}
+
+
+/* ==========================
+   Footer
+========================== */
+
+.site-footer {
+    background: var(--primary-dark);
+    color: white;
+    padding: 28px 0;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-footer .logo {
+    color: white;
+}
+
+.site-footer p {
+    font-size: 13px;
+    color: #c4d8d0;
+}
+
+
+/* ==========================
+   Responsive Design
+========================== */
+
+@media (max-width: 768px) {
+
+    .header-content {
+        flex-direction: column;
+        padding: 20px 0;
+        gap: 15px;
+    }
+
+    .main-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 70px 0;
+    }
+
+    .legal-section {
+        padding: 60px 0;
+    }
+
+    .legal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .legal-document {
+        padding: 28px 22px;
+    }
+
+    .legal-document h2 {
+        font-size: 21px;
+    }
+
+    .contact-section {
+        padding: 50px 0;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+}
